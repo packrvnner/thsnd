@@ -6059,6 +6059,11 @@
       "t": 1796197494,
       "nav": 9476.27,
       "px": 1666.73
+    },
+    {
+      "t": 1796292114,
+      "nav": 9349.2,
+      "px": 1525.8
     }
   ],
   "trades": [
@@ -7619,40 +7624,40 @@
       "navAfter": 9935.12
     }
   ],
-  "ticks": 1210,
+  "ticks": 1211,
   "lp": {
     "entryPx": 1728.45,
     "k": 72.05114942385458,
-    "fees": 45.68324723661984,
+    "fees": 45.71589687701943,
     "opened": 1783094935,
     "basis": 3000
   },
   "costsPaid": 490.076950687456,
-  "lpFeesEarned": 45.68324723661984,
+  "lpFeesEarned": 45.71589687701943,
   "wethBasisUsd": 0,
   "state": {
     "usdc": 6489.06,
     "weth": 0,
-    "lp": 2987.21,
+    "lp": 2860.14,
     "positions": [
       {
         "name": "WETH/USDC LP",
         "size": "50/50 pool share",
         "entry": "$3000 @ ETH 1728.45",
         "opened": 1783094935,
-        "value": 2987.21,
-        "pnl": -12.79,
-        "note": "incl. fees +$45.68 · IL priced exactly"
+        "value": 2860.14,
+        "pnl": -139.86,
+        "note": "incl. fees +$45.72 · IL priced exactly"
       }
     ],
     "costs": 490.08,
-    "lpFees": 45.6832,
+    "lpFees": 45.7159,
     "warmup": null,
-    "status": "down 5.24% since start · $490.08 paid in simulated costs · $45.68 earned in simulated LP fees · momentum sleeve FLAT",
+    "status": "down 6.51% since start · $490.08 paid in simulated costs · $45.72 earned in simulated LP fees · momentum sleeve FLAT",
     "lpAprEst": 0.1,
     "strategy": "v2: momentum + 30% LP sleeve (LP simulated, fees estimated, IL exact)",
-    "px": 1666.73,
-    "nav": 9476.27,
-    "updated": "2026-12-02T07:44:54.846Z"
+    "px": 1525.8,
+    "nav": 9349.2,
+    "updated": "2026-12-03T10:01:54.693Z"
   }
 }
